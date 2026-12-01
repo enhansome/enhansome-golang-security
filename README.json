@@ -208,7 +208,7 @@
                 "open_issues": 44,
                 "owner": "tomnomnom",
                 "repo": "httprobe",
-                "stars": 3124,
+                "stars": 3125,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:30:56.404Z"
@@ -288,11 +288,11 @@
                 "id": 63625434,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T00:45:49Z",
-                "open_issues": 22,
+                "last_commit": "2026-11-30T12:01:38Z",
+                "open_issues": 7,
                 "owner": "securego",
                 "repo": "gosec",
-                "stars": 9029,
+                "stars": 9032,
                 "topics": [
                   "golang",
                   "security",
@@ -524,7 +524,7 @@
                 "open_issues": 4,
                 "owner": "denji",
                 "repo": "golang-tls",
-                "stars": 1327,
+                "stars": 1328,
                 "topics": [
                   "awesome",
                   "go",
@@ -556,7 +556,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T19:31:37.956Z",
+    "last_updated": "2026-12-01T00:18:57.153Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Golang Security resources 🕶🔐",
