@@ -226,7 +226,7 @@
                 "language": "Go",
                 "license": "MIT",
                 "last_commit": "2023-02-25T01:40:23Z",
-                "open_issues": 7,
+                "open_issues": 8,
                 "owner": "o1egl",
                 "repo": "paseto",
                 "stars": 940,
@@ -288,11 +288,11 @@
                 "id": 63625434,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T12:01:38Z",
-                "open_issues": 7,
+                "last_commit": "2026-12-01T16:34:14Z",
+                "open_issues": 8,
                 "owner": "securego",
                 "repo": "gosec",
-                "stars": 9032,
+                "stars": 9031,
                 "topics": [
                   "golang",
                   "security",
@@ -399,7 +399,7 @@
                 "open_issues": 343,
                 "owner": "cloudflare",
                 "repo": "cfssl",
-                "stars": 9522,
+                "stars": 9523,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:30:56.404Z"
@@ -476,7 +476,7 @@
                 "open_issues": 29,
                 "owner": "OWASP",
                 "repo": "Go-SCP",
-                "stars": 5303,
+                "stars": 5304,
                 "topics": [
                   "appsec",
                   "golang"
@@ -556,7 +556,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T00:18:57.153Z",
+    "last_updated": "2026-12-02T09:21:51.493Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Golang Security resources 🕶🔐",
