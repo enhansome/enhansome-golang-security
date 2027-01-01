@@ -18,10 +18,10 @@
                 "language": "Go",
                 "license": "MIT",
                 "last_commit": "2026-11-10T13:01:34Z",
-                "open_issues": 0,
+                "open_issues": 2,
                 "owner": "unrolled",
                 "repo": "secure",
-                "stars": 2359,
+                "stars": 2363,
                 "topics": [
                   "go",
                   "golang",
@@ -47,7 +47,7 @@
                 "open_issues": 17,
                 "owner": "justinas",
                 "repo": "nosurf",
-                "stars": 1759,
+                "stars": 1758,
                 "topics": [
                   "csrf",
                   "go",
@@ -102,7 +102,7 @@
                 "language": "Go",
                 "license": "BSD-3-Clause",
                 "last_commit": "2023-11-08T15:56:24Z",
-                "open_issues": 17,
+                "open_issues": 14,
                 "owner": "gorilla",
                 "repo": "securecookie",
                 "stars": 732,
@@ -184,10 +184,10 @@
                 "language": "Go",
                 "license": "MIT",
                 "last_commit": "2021-11-04T09:15:13Z",
-                "open_issues": 137,
+                "open_issues": 136,
                 "owner": "dgrijalva",
                 "repo": "jwt-go",
-                "stars": 10720,
+                "stars": 10708,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:30:56.404Z"
@@ -208,7 +208,7 @@
                 "open_issues": 44,
                 "owner": "tomnomnom",
                 "repo": "httprobe",
-                "stars": 3125,
+                "stars": 3134,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:30:56.404Z"
@@ -229,7 +229,7 @@
                 "open_issues": 8,
                 "owner": "o1egl",
                 "repo": "paseto",
-                "stars": 940,
+                "stars": 939,
                 "topics": [
                   "auth",
                   "authentication",
@@ -288,11 +288,11 @@
                 "id": 63625434,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T16:34:14Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-23T15:23:32Z",
+                "open_issues": 61,
                 "owner": "securego",
                 "repo": "gosec",
-                "stars": 9031,
+                "stars": 9060,
                 "topics": [
                   "golang",
                   "security",
@@ -320,7 +320,7 @@
                 "open_issues": 0,
                 "owner": "alecthomas",
                 "repo": "gometalinter",
-                "stars": 3468,
+                "stars": 3467,
                 "topics": [
                   "go",
                   "gometalinter",
@@ -396,10 +396,10 @@
                 "language": "Go",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-11-19T18:39:06Z",
-                "open_issues": 343,
+                "open_issues": 370,
                 "owner": "cloudflare",
                 "repo": "cfssl",
-                "stars": 9523,
+                "stars": 9541,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:30:56.404Z"
@@ -473,10 +473,10 @@
                 "language": "Go",
                 "license": "CC-BY-SA-4.0",
                 "last_commit": "2024-05-31T08:03:49Z",
-                "open_issues": 29,
+                "open_issues": 30,
                 "owner": "OWASP",
                 "repo": "Go-SCP",
-                "stars": 5304,
+                "stars": 5299,
                 "topics": [
                   "appsec",
                   "golang"
@@ -520,11 +520,11 @@
                 "id": 85368976,
                 "language": null,
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-15T00:09:34Z",
+                "last_commit": "2026-12-06T06:58:03Z",
                 "open_issues": 4,
                 "owner": "denji",
                 "repo": "golang-tls",
-                "stars": 1328,
+                "stars": 1333,
                 "topics": [
                   "awesome",
                   "go",
@@ -556,7 +556,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T09:21:51.493Z",
+    "last_updated": "2027-01-01T18:59:26.691Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Golang Security resources 🕶🔐",
@@ -565,10 +565,10 @@
       "language": null,
       "license": null,
       "last_commit": "2024-06-05T15:04:42Z",
-      "open_issues": 10,
+      "open_issues": 11,
       "owner": "guardrailsio",
       "repo": "awesome-golang-security",
-      "stars": 1957,
+      "stars": 1955,
       "topics": [
         "awesome-list",
         "golang",
