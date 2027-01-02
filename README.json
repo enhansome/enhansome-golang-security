@@ -21,7 +21,7 @@
                 "open_issues": 2,
                 "owner": "unrolled",
                 "repo": "secure",
-                "stars": 2363,
+                "stars": 2362,
                 "topics": [
                   "go",
                   "golang",
@@ -47,7 +47,7 @@
                 "open_issues": 17,
                 "owner": "justinas",
                 "repo": "nosurf",
-                "stars": 1758,
+                "stars": 1757,
                 "topics": [
                   "csrf",
                   "go",
@@ -73,7 +73,7 @@
                 "open_issues": 40,
                 "owner": "gorilla",
                 "repo": "csrf",
-                "stars": 1212,
+                "stars": 1211,
                 "topics": [
                   "csrf",
                   "csrf-protection",
@@ -229,7 +229,7 @@
                 "open_issues": 8,
                 "owner": "o1egl",
                 "repo": "paseto",
-                "stars": 939,
+                "stars": 938,
                 "topics": [
                   "auth",
                   "authentication",
@@ -289,10 +289,10 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-12-23T15:23:32Z",
-                "open_issues": 61,
+                "open_issues": 64,
                 "owner": "securego",
                 "repo": "gosec",
-                "stars": 9060,
+                "stars": 9061,
                 "topics": [
                   "golang",
                   "security",
@@ -366,7 +366,7 @@
                 "open_issues": 0,
                 "owner": "Checkmarx",
                 "repo": "chainjacking",
-                "stars": 65,
+                "stars": 64,
                 "topics": [
                   "go",
                   "golang",
@@ -396,7 +396,7 @@
                 "language": "Go",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-11-19T18:39:06Z",
-                "open_issues": 370,
+                "open_issues": 371,
                 "owner": "cloudflare",
                 "repo": "cfssl",
                 "stars": 9541,
@@ -556,7 +556,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T18:59:26.691Z",
+    "last_updated": "2027-01-02T17:30:54.882Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Golang Security resources 🕶🔐",
